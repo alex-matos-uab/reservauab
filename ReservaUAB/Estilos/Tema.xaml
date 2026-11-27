@@ -1,0 +1,104 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+	<SolidColorBrush x:Key="CorPrimaria" Color="#1565C0"/>
+	<SolidColorBrush x:Key="CorPrimariaClara" Color="#E3F2FD"/>
+	<SolidColorBrush x:Key="CorTexto" Color="#263238"/>
+	<SolidColorBrush x:Key="CorTextoSuave" Color="#607D8B"/>
+	<SolidColorBrush x:Key="CorBorda" Color="#CFD8DC"/>
+
+	<Style x:Key="BotaoNav" TargetType="Button">
+		<Setter Property="Width" Value="38"/>
+		<Setter Property="Height" Value="38"/>
+		<Setter Property="FontSize" Value="15"/>
+		<Setter Property="Background" Value="White"/>
+		<Setter Property="Foreground" Value="{StaticResource CorPrimaria}"/>
+		<Setter Property="BorderBrush" Value="{StaticResource CorBorda}"/>
+		<Setter Property="BorderThickness" Value="1"/>
+		<Setter Property="Cursor" Value="Hand"/>
+		<Setter Property="Template">
+			<Setter.Value>
+				<ControlTemplate TargetType="Button">
+					<Border x:Name="Fundo" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="10">
+						<ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+					</Border>
+					<ControlTemplate.Triggers>
+						<Trigger Property="IsMouseOver" Value="True">
+							<Setter TargetName="Fundo" Property="Background" Value="{StaticResource CorPrimariaClara}"/>
+						</Trigger>
+					</ControlTemplate.Triggers>
+				</ControlTemplate>
+			</Setter.Value>
+		</Setter>
+	</Style>
+
+	<Style x:Key="BotaoSecundario" TargetType="Button">
+		<Setter Property="Padding" Value="16,8"/>
+		<Setter Property="FontSize" Value="13"/>
+		<Setter Property="Background" Value="White"/>
+		<Setter Property="Foreground" Value="{StaticResource CorPrimaria}"/>
+		<Setter Property="BorderBrush" Value="{StaticResource CorBorda}"/>
+		<Setter Property="BorderThickness" Value="1"/>
+		<Setter Property="Cursor" Value="Hand"/>
+		<Setter Property="Template">
+			<Setter.Value>
+				<ControlTemplate TargetType="Button">
+					<Border x:Name="Fundo" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8" Padding="{TemplateBinding Padding}">
+						<ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+					</Border>
+					<ControlTemplate.Triggers>
+						<Trigger Property="IsMouseOver" Value="True">
+							<Setter TargetName="Fundo" Property="Background" Value="{StaticResource CorPrimariaClara}"/>
+						</Trigger>
+					</ControlTemplate.Triggers>
+				</ControlTemplate>
+			</Setter.Value>
+		</Setter>
+	</Style>
+
+	<Style x:Key="BotaoPrimario" TargetType="Button">
+		<Setter Property="Padding" Value="18,10"/>
+		<Setter Property="FontSize" Value="13"/>
+		<Setter Property="FontWeight" Value="SemiBold"/>
+		<Setter Property="Background" Value="{StaticResource CorPrimaria}"/>
+		<Setter Property="Foreground" Value="White"/>
+		<Setter Property="BorderThickness" Value="0"/>
+		<Setter Property="Cursor" Value="Hand"/>
+		<Setter Property="Template">
+			<Setter.Value>
+				<ControlTemplate TargetType="Button">
+					<Border x:Name="Fundo" Background="{TemplateBinding Background}" CornerRadius="8" Padding="{TemplateBinding Padding}">
+						<ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+					</Border>
+					<ControlTemplate.Triggers>
+						<Trigger Property="IsMouseOver" Value="True">
+							<Setter TargetName="Fundo" Property="Background" Value="#0D47A1"/>
+						</Trigger>
+					</ControlTemplate.Triggers>
+				</ControlTemplate>
+			</Setter.Value>
+		</Setter>
+	</Style>
+
+	<Style TargetType="TextBox">
+		<Setter Property="Padding" Value="10,8"/>
+		<Setter Property="FontSize" Value="13"/>
+		<Setter Property="BorderBrush" Value="{StaticResource CorBorda}"/>
+		<Setter Property="BorderThickness" Value="1"/>
+		<Setter Property="Background" Value="White"/>
+		<Setter Property="Template">
+			<Setter.Value>
+				<ControlTemplate TargetType="TextBox">
+					<Border x:Name="Fundo" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" CornerRadius="8">
+						<ScrollViewer x:Name="PART_ContentHost" Margin="{TemplateBinding Padding}" VerticalAlignment="Center"/>
+					</Border>
+					<ControlTemplate.Triggers>
+						<Trigger Property="IsFocused" Value="True">
+							<Setter TargetName="Fundo" Property="BorderBrush" Value="{StaticResource CorPrimaria}"/>
+						</Trigger>
+					</ControlTemplate.Triggers>
+				</ControlTemplate>
+			</Setter.Value>
+		</Setter>
+	</Style>
+</ResourceDictionary>

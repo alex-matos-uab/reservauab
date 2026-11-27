@@ -1,0 +1,16 @@
+# Build output
+.vs/
+**/bin/
+**/obj/
+
+# IDE and local user settings
+*.user
+*.suo
+
+# Local publish profiles contain machine-specific paths
+ReservaUAB/Properties/PublishProfiles/*.pubxml
+
+# Local SQLite data
+*.db
+*.db-shm
+*.db-wal
